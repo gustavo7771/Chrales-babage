@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charles Babbage - Pai da Computação</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #000000;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        nav {
+            background: #4e4e4e;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            font-size: large;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, .15);
+        }
+
+        h2 {
+            color: #1b263b;
+            margin-bottom: 15px;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #1b263b;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        #imagem {
+            width: 15%;
+            border-radius: 10px;
+            float: left;
+            margin: 0 20px 10px 0;
+        }
+
+        #imagem2 {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid white;
+            margin: 10px auto 0 auto;
+            float: right;
+            margin-top: -134px;
+        }
+
+        #imagem3 {
+            display: block;
+            width: 100%;
+            max-width: 560px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 3px solid #1b263b;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+            margin: 20px auto;
+        }
+
+        section ul {
+            margin: 12px 0 12px 25px;
+            line-height: 2;
+        }
+
+        section ul li {
+            color: #444;
+        }
+
+        .destaque {
+            background: #eef2f7;
+            border-left: 4px solid #1b263b;
+            padding: 12px 18px;
+            border-radius: 6px;
+            margin: 16px 0;
+            font-style: italic;
+            color: #1b263b;
+        }
+
+        section p {
+            margin-bottom: 12px;
+        }
+
+        #Referencias{
+            text-align: justify;
+            font-size: small;
+        }
+
+        #Titulo_refs{
+            text-align: left;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Charles Babbage</h1>
+        <p>O Pai da Computação</p>
+        <img src="https://s2.glbimg.com/xLbZ_qMpUDRA35L6cxYbcnjqMOc=/e.glbimg.com/og/ed/f/original/2018/10/18/charles_babbage_1860.jpg" alt="Charles Babbage" id="imagem2">
+    </header>
+
+    <nav>
+        <a href="#biografia">Biografia</a>
+        <a href="#contribuicao">Contribuição</a>
+        <a href="#desafios">Desafios</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="biografia">
+
+            <h2>Biografia</h2>
+
+            <p>
+                Charles Babbage nasceu em <strong>26 de dezembro de 1791</strong>, em Londres, na Inglaterra.
+                Desde pequeno, ele já mostrava uma curiosidade enorme pela matemática e pela lógica —
+                o tipo de criança que ficava horas tentando entender como as coisas funcionavam.
+                Mais tarde, entrou na <strong>Universidade de Cambridge</strong>, onde se destacou entre os melhores
+                estudantes de sua época.
+            </p>
+
+            <p>
+                Babbage viveu em um período incrivel: a <strong>Revolução Industrial</strong>. Era uma época em que
+                as máquinas começavam a mudar tudo, das fábricas ao transporte. Só que os cálculos matemáticos
+                ainda eram feitos à mão, por grupos de pessoas — e ótimo dizer que esses grupos cometiam muitos erros.
+                Foi aí que Babbage teve a ideia: <em>e se uma máquina pudesse fazer isso com perfeicão?</em>
+            </p>
+
+            <p>
+                Além dos estudos, ele também ocupou a cadeira de <strong>Professor Lucasiano de Matemática</strong>
+                em Cambridge — o mesmo posto famoso que Isaac Newton já havia ocupado. Babbage era apaixonado
+                por estatísticas, criptografia, e adorava analisar como as coisas podiam ser mais eficientes.
+                Faleceu em <strong>18 de outubro de 1871</strong>, deixando um legado que só seria totalmente
+                reconhecido muitos anos depois.
+            </p>
+
+            <div class="destaque">
+                "Em toda a minha vida, nunca passei um único dia que não tenha tentado descobrir algo novo."
+                — Charles Babbage
+            </div>
+
+        </section>
+
+        <section id="contribuicao">
+
+            <h2>A Grande Contribuição</h2>
+
+            <p>
+                Antes de chegar ao seu projeto mais famoso, Babbage já havia inventado a
+                <strong>Máquina Diferencial</strong>, lá por volta de 1822. Era um engenho mecânico que conseguia
+                calcular tabelas matemáticas sozinho e até imprimir os resultados. Para a época, isso era
+                algo completamente surpreendente. Mas o projeto acabou sendo abandonado por falta de dinheiro.
+            </p>
+
+            <p>
+                Mesmo assim, Babbage não desistiu. Em 1837, ele apresentou o projeto da
+                <strong>Máquina Analítica</strong> — e foi aí que tudo mudou. Essa máquina seria capaz
+                de ser <em>programada</em> para fazer diferentes tipos de cálculo, o que a torna o primeiro
+                conceito de computador programável da história. Ela teria uma parte para processar os cálculos,
+                outra para guardar informações, e receberia instruções por meio de cartões perfurados.
+            </p>
+
+            <p>
+                Uma parceria importante nessa jornada foi com <strong>Ada Lovelace</strong>, filha do famoso
+                poeta Lord Byron. Ada entendia tão bem a Máquina Analítica que chegou a escrever um algoritmo
+                para ela — sendo considerada hoje a <em>primeira programadora da história</em>. Juntos,
+                Babbage e Ada traçaram ideias que só seriam realizadas décadas depois.
+            </p>
+
+        </section>
+        <section id="maquina-analitica">
+            <h2>A Máquina Analítica em Detalhes</h2>
+            <img src="https://static.wixstatic.com/media/7d39a7_22572892a634482e821f5f075070bbf6~mv2.jpeg/v1/fill/w_568,h_378,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/7d39a7_22572892a634482e821f5f075070bbf6~mv2.jpeg"
+                alt="Máquina Analítica de Charles Babbage" id="imagem3">
+            <p>
+                O que você vê na imagem é uma réplica da <strong>Máquina Diferencial Nº 2</strong>, montada entre
+                1989 e 1991 pelo <em>Science Museum de Londres</em> usando exatamente os planos originais de Babbage.
+                São mais de <strong>8.000 peças</strong> e o peso chega a quase <strong>5 toneladas</strong>.
+                Ela funciona de verdade — o que prova que Babbage não estava sonhando: era tecnicamente possível.
+            </p>
+            <div class="destaque">
+                Uma segunda cópia dessa máquina foi construída em 2000 e hoje fica exposta no
+                <em>Computer History Museum</em>, na Califórnia, EUA. Qualquer um pode ir lá ver.
+            </div>
+        </section>
+        <section id="desafios">
+
+            <h2>Desafios e Representatividade</h2>
+
+            <p>
+                Babbage teve uma vida cheia de frustrações. Suas máquinas eram geniais no papel, mas
+                construí-las era outra história. A tecnologia da época simplesmente não conseguia fabricar
+                peças metálicas com a precisão que os projetos exigiam. Era como tentar montar um relógio
+                extremamente fino com ferramentas feitas para carpintaria.
+            </p>
+
+            <p>
+                Para piorar, o governo britânico chegou a investir uma quantia enorme no projeto da
+                Máquina Diferencial, mas cortou o financiamento antes que ela ficasse pronta. Babbage ainda
+                brigou com o engenheiro responsável pela construção, que parou o trabalho por desentendimentos
+                de pagamento. No fim, Babbage acabou gastando grande parte do seu próprio dinheiro
+                para continuar pesquisando.
+            </p>
+
+            <p>
+                Mesmo com tudo isso, ele nunca abandonou suas ideias. E essas ideias sobreviveram.
+                Décadas depois, <strong>Alan Turing</strong> — o homem que decifrou códigos na Segunda Guerra Mundial
+                e é considerado o pai da computação moderna — se inspirou em princípios muito parecidos
+                com os que Babbage havia pensado.
+            </p>
+
+            <p>
+                Hoje, Charles Babbage é lembrado como o <strong>"Pai da Computação"</strong>. Cada vez que
+                você usa um celular, um computador ou qualquer sistema digital, está usando algo que,
+                lá no fundo, começou com as ideias dele — um britânico do século XIX que simplesmente
+                recusou aceitar que os erros humanos eram inevitáveis.
+            </p>
+
+            <div class="destaque">
+                Curiosidade: a linguagem de programação <em>Ada</em>, usada em sistemas militares e
+                aeroespaciais nos anos 1980, foi batizada em homenagem a Ada Lovelace —
+                a parceira de Babbage e primeira programadora da história.
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p style="text-align: center;">Gustavo Favero Bonetti e Pietro Eduardo 2° ano tec. informatica para internet </p>
+        <label id="Titulo_refs">Referências:</label>
+        <h1 id="Referencias">
+            <strong> Babbage: saiba quem foi o engenheiro “pai do computador”. </strong> Galileu. Disponível em: <a href="https://revistagalileu.globo.com/Ciencia/noticia/2018/10/charles-babbage-saiba-quem-foi-o-engenheiro-pai-do-computador.html">https://revistagalileu.globo.com/Ciencia/noticia/2018/10/charles-babbage-saiba-quem-foi-o-engenheiro-pai-do-computador.html</a> Acesso em: 26 junho. 2026.
+        </h1>
+        <br>
+        <h1 id="Referencias">
+            <strong>MENDES, Heloisa. Charles Babbage: Pai da computação. </strong> Wiki UFPR, 2022. Disponível em: <a href="https://wiki.inf.ufpr.br/computacao/doku.php?id=c:charles_babbage.">https://wiki.inf.ufpr.br/computacao/doku.php?id=c:charles_babbage.</a> Acesso em: 25 jun. 2026. 
+        </h1>
+        <br>
+        <h1 id="Referencias">
+            <strong>Bromley, Allan G. (Setembro de 1982). «Charles Babbage's Analytical Engine.</strong> Charles Babbage’s Analytical Engine, 1838. Acesso em: 27 jun. 2026.
+        </h1>
+        <br>
+        <h1 id="Referencias">
+            <strong>CHARLES Babbage: um cientista muito além de seu tempo. Tecmundo, [s. l.], 2022.</strong> Disponível em: <a href="https://www.tecmundo.com.br/historia/16641-charles-babbage-um-cientista-muito-alem-de-seu-tempo.htm">https://www.tecmundo.com.br/historia/16641-charles-babbage-um-cientista-muito-alem-de-seu-tempo.html</a> em: 26 jul. 2026
+        </h1>
+    </footer>
+
+</body>
+
+</html>
